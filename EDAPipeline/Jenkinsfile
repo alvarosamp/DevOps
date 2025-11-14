@@ -1,0 +1,50 @@
+pipeline {
+  agent any
+
+  environment {
+    APP_IMAGE = "edapipeline:${env.BUILD_NUMBER ?: 'latest'}"
+  }
+
+  stages {
+    stage('Checkout') {
+      steps {
+        checkout scm
+      }
+    }
+
+    stage('Build image') {
+      steps {
+        // Build da imagem a partir do Dockerfile em EDAPipeline/Dockerfile
+        sh 'docker build -t ${APP_IMAGE} -f EDAPipeline/Dockerfile .'
+      }
+    }
+
+    stage('Run EDA in container') {
+      steps {
+        sh '''
+        mkdir -p artifacts
+        docker run --rm \
+          -v "$(pwd)/artifacts:/artifacts" \
+          ${APP_IMAGE}
+        '''
+      }
+    }
+
+    // opcional: stage para push para registry
+    stage('Push image (optional)') {
+      when { expression { return false } }
+      steps {
+        // Exemplo de push — habilite e configure credenciais se quiser usar
+        // sh 'docker login -u $REGISTRY_USER -p $REGISTRY_PASS myregistry.example.com'
+        // sh 'docker tag ${APP_IMAGE} myregistry.example.com/edapipeline:${BUILD_NUMBER}'
+        // sh 'docker push myregistry.example.com/edapipeline:${BUILD_NUMBER}'
+      }
+    }
+  }
+
+  post {
+    always {
+      archiveArtifacts artifacts: 'artifacts/**', fingerprint: true
+    }
+  }
+}
