@@ -1,0 +1,24 @@
+Started by user [8mha:////4MXqtOJ2ez7QjdQvhGxJOJopNpw+twsQZJdgDJI1AZnxAAAAnR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAxeoBn6pcWpRfqJOWWJRfnJiUWpOZkAoyQf08cAAAA=[0mAlvaro Careli
+[Sun Nov 16 16:21:54 UTC 2025] Starting branch indexing...
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+using GIT_ASKPASS to set credentials 
+ > /usr/bin/git ls-remote --symref -- https://github.com/alvarosamp/DevOps.git # timeout=10
+ > /usr/bin/git rev-parse --resolve-git-dir /var/jenkins_home/caches/git-2e63e99aecd51935e90c9a31f7e1bb80/.git # timeout=10
+Setting origin to https://github.com/alvarosamp/DevOps.git
+ > /usr/bin/git config remote.origin.url https://github.com/alvarosamp/DevOps.git # timeout=10
+Fetching & pruning origin...
+Listing remote references...
+ > /usr/bin/git config --get remote.origin.url # timeout=10
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+using GIT_ASKPASS to set credentials 
+ > /usr/bin/git ls-remote -h -- https://github.com/alvarosamp/DevOps.git # timeout=10
+Fetching upstream changes from origin
+ > /usr/bin/git config --get remote.origin.url # timeout=10
+using GIT_ASKPASS to set credentials 
+ > /usr/bin/git fetch --no-tags --force --progress --prune -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+Checking branches...
+Processed 1 branches
+[Sun Nov 16 16:21:55 UTC 2025] Finished branch indexing. Indexing took 1.4 sec
+Finished: SUCCESS

@@ -1,0 +1,35 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.4
+Build-Jdk-Spec: 21
+Specification-Title: GitLab Plugin
+Specification-Version: 1.9
+Implementation-Title: GitLab Plugin
+Implementation-Version: 1.9.10
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: gitlab-plugin
+Short-Name: gitlab-plugin
+Long-Name: GitLab Plugin
+Url: https://github.com/jenkinsci/gitlab-plugin
+Compatible-Since-Version: 1.4.0
+Plugin-Version: 1.9.10
+Hudson-Version: 2.492.3
+Jenkins-Version: 2.492.3
+Plugin-Dependencies: caffeine-api:3.2.2-178.v353b_8428ed56,commons-lang3
+ -api:3.19.0-104.v12125f33a_255,jakarta-xml-bind-api:4.0.5-3.v3d5b_a_739
+ 65b_9,javax-activation-api:1.2.0-8,jersey3-api:3.1.11-2.v4a_b_db_cf4557
+ b_,joda-time-api:2.14.0-149.v1c3ce991d1b_9,workflow-job:1549.vc8d7f497b
+ _22f,workflow-step-api:710.v3e456cc85233,apache-httpcomponents-client-4
+ -api:4.5.14-269.vfa_2321039a_83,credentials:1447.v4cb_b_539b_5321,displ
+ ay-url-api:2.217.va_6b_de84cc74b_,git-client:6.1.5,git:5.7.0,jackson2-a
+ pi:2.20.0-420.v8a_08b_d57ca_05,matrix-project:858.vb_b_eb_9a_7ea_99e,pl
+ ain-credentials:199.v9f8e1f741799;resolution:=optional,scm-api:709.v6c2
+ 7075a_b_1c7,ssh-credentials:361.vb_f6760818e8c;resolution:=optional
+Plugin-Developers: 
+Plugin-License-Name: GPL v2.0 License
+Plugin-License-Url: http://www.gnu.org/licenses/old-licenses/gpl-2.0-sta
+ ndalone.html
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/gitlab-plugin
+Plugin-ScmTag: gitlab-plugin-1.9.10
+Plugin-ScmUrl: https://github.com/jenkinsci/gitlab-plugin
+Implementation-Build: 23749872e6254b087b661ed944a941287651edd9
+
